@@ -1,0 +1,29 @@
+[
+  {
+    "model": "permissions.role",
+    "pk": 1,
+    "fields": {
+      "name": "admin",
+      "description": "Acceso total al sistema",
+      "permissions": []
+    }
+  },
+  {
+    "model": "permissions.role",
+    "pk": 2,
+    "fields": {
+      "name": "staff",
+      "description": "Acceso operativo — puede gestionar contenido",
+      "permissions": []
+    }
+  },
+  {
+    "model": "permissions.role",
+    "pk": 3,
+    "fields": {
+      "name": "viewer",
+      "description": "Solo lectura — no puede crear ni editar",
+      "permissions": []
+    }
+  }
+]
